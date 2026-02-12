@@ -1,0 +1,364 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: cursive;
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+}
+
+header {
+    width: 75%;
+    margin-top: 5px;
+}
+
+
+
+#top-header {
+    background-image: url(../assets/img/cropped-diadema.jpg);
+    width: 100%;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position-y: -200px;
+    height: 175px;
+}
+
+#top-left-header {
+    padding: 5px 0 5px 15px; 
+}
+
+#top-left-header p{
+    padding-top: 20px;
+    color: rgb(4, 62, 117);
+    font-size: 1.2em;
+}
+
+header nav {
+    margin-top: 10px;
+}
+
+header nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 13vw;
+    text-decoration: none;
+    font-size: 2rem;
+}
+
+header nav ul a {
+    color: rgb(22, 90, 167);
+    text-decoration: none;
+}
+
+nav li a {
+    display: inline-block;
+    text-align: center;
+}
+
+main {
+    display: flex;
+    flex-direction: column;
+    width: 75%;
+    margin-top: 1vh;
+    gap: 20px;
+}
+
+#first-line {
+    display: flex;
+    align-items: flex-start;
+    justify-content: center;
+    gap: 2vw;
+    height: 300px;
+}
+
+#first-line .text {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 50%;
+    height: 100%;
+    padding-left: 20px;
+    padding-right: 20px;
+}
+
+#first-line .text p{
+    text-indent: 50px;
+    text-align: justify;
+}
+
+#first-line .text img {
+    width: 175px;
+    padding-top: 15px;
+    margin-bottom: 25px;
+}
+
+#first-line .image {
+    position: relative;
+    width: 25%;
+    height: 300px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+}
+
+#first-line .image img {
+    width: 100%;
+    height: 100%;
+    object-fit: fill;
+}
+
+#first-line .image h3 {
+    width: 100%;
+    position: absolute;
+    background-color: rgba(256, 256, 256, 0.4);
+    top: 0;
+    text-align: center;
+}
+
+#second-line {
+    padding: 10px 0 20px 0;
+    max-width: 100%;
+    display: flex;
+    flex-direction: column;
+    text-align: right;
+    justify-content: center;
+    padding-right: 50%;
+    gap: 20px;
+}
+
+#second-line h2{
+    color: #683240;
+    font-size: 2em;
+}
+
+#second-line h2 img{
+    margin-right: -20px;
+}
+
+#second-line p {
+    font-size: 1.7em;
+}
+
+#second-line a {
+    display: table;
+    font-size: 1.7em;
+    text-decoration: none;
+    border: 2px solid #683240;
+    margin-left: auto;
+    width: 25%;
+    text-align: center;
+    line-height: 50px;
+}
+
+#second-line a:hover {
+    background-color: #683240;
+    color: white;
+}
+
+#second-line a:visited {
+    color: #683240;
+}
+
+#second-line a:visited:hover {
+    color: white;
+}
+
+#third-line {
+    padding: 30px;
+}
+
+#third-line .up{
+    display: flex;
+    gap: 20px;
+}
+
+#third-line .up img{
+    width: 250px;
+}
+
+#third-line .right {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    padding-bottom: 20px;
+}
+
+#third-line span {
+    color: red;
+}
+
+.separator {
+    margin-left: auto;
+    margin-right: auto;
+    margin-top: 30px;
+    border-radius: 20px;
+    border: none;
+    height: 5px;
+    background-color: red;
+    width: 75vh;
+}
+
+.goals {
+    list-style: "-";
+    padding-left: 20px;
+}
+
+.goals li {
+    padding-left: 7px;
+}
+
+.goals li::marker {    
+    color: red;
+    font-weight: bold;
+    font-size: 2em;
+}
+
+#last-line {
+    width: 100%;
+    display: flex;
+    gap: 100px;
+    padding: 20px;
+}
+
+#last-line .left {
+    width: 50%;
+}
+
+#last-line .right {
+    margin-left: 200px;
+}
+
+#last-line h3 {
+    color: rgb(170, 170, 24);
+    margin-top: 15px;   
+    margin-bottom: 5px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.inside {
+    margin-left: 25px;
+}
+
+footer {
+    margin-top: 20px;
+    width: 75%;
+    margin-bottom: 20px;
+}
+
+footer .main {
+    background-color: rgb(255, 176, 79);
+    padding: 20px 20px 20px 10px;
+    display: flex;
+    justify-content: space-between;
+    text-align: center;
+}
+
+footer .main .blogo {
+    height: 40px;
+}
+
+footer .main p {
+    font-size: 1.4em;
+}
+
+footer .main div {
+    flex: 1;
+}
+
+footer .main .first p{
+    margin-bottom: 20px;
+}
+
+.redtext {
+    color: red;
+}
+
+.redT {
+    color: red;
+    font-size: 1.6em;
+    margin-bottom: 20px;
+}
+
+.links {
+    display: flex;
+    gap: 20px;
+    max-width: 100%;
+    justify-content: center;
+}
+
+.links a {
+    margin-top: 30px;
+    display: flex;
+    font-size: 1.4em;
+    text-decoration: none;
+    color: black;
+    width: 150px;
+    height: 75px;
+    align-items: center;
+    justify-content: center;
+    border-radius: 12px;
+    margin-bottom: 20px;
+}
+
+.links a::after {
+    color: black;
+}
+
+.join {
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+
+.lasty .icones img {
+    width: 4em;
+}
+
+.copyright {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: black;
+    color: white;
+    height: 50px;
+}
+
+.shadow {
+    box-shadow: 0 0 10px black;
+}
+
+/* ANIMATIONS AND HR */
+
+nav hr {
+    height: 10px;
+    border: none;
+    border-radius: 16px;
+    /* Nom | Durée | Timing | Répétition | Alternate : 0 -> 100 puis 100 -> 0*/ 
+    animation: grow 2s ease-in-out infinite alternate;
+    
+}
+
+.red {
+    background-color: red;
+}
+
+.yellow {
+    background-color: rgb(252, 252, 132);
+}
+
+@keyframes grow {
+    from {
+        width: 0;
+    }
+    to {
+        width: 100%;
+    }
+}
