@@ -343,7 +343,7 @@ nav hr {
     border-radius: 16px;
     /* Nom | Durée | Timing | Répétition | Alternate : 0 -> 100 puis 100 -> 0*/ 
     animation: grow 2s ease-in-out infinite alternate;
-    
+    transform: scaleX(0);
 }
 
 .red {
@@ -356,9 +356,26 @@ nav hr {
 
 @keyframes grow {
     from {
-        width: 0;
+        transform: scaleX(0);
     }
     to {
-        width: 100%;
+        transform: scaleX(1);
     }
+}
+
+/* Slide in effect */
+@keyframes begin {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+main > div {
+    opacity: 0;
+    animation: begin 1.5s ease-out forwards;
 }
