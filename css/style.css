@@ -333,6 +333,7 @@ footer .main .first p{
 
 .shadow {
     box-shadow: 0 0 10px black;
+    border-radius: 7px;
 }
 
 /* ANIMATIONS AND HR */
@@ -341,7 +342,7 @@ nav hr {
     height: 10px;
     border: none;
     border-radius: 16px;
-    /* Nom | Durée | Timing | Répétition | Alternate : 0 -> 100 puis 100 -> 0*/ 
+    /* Nom | Durée | Timing | Répétition | Alternate : 0 -> 100 puis 100 -> 0* : order is not important */ 
     animation: grow 2s ease-in-out infinite alternate;
     transform: scaleX(0);
 }
@@ -378,4 +379,47 @@ nav hr {
 main > div {
     opacity: 0;
     animation: begin 1.5s ease-out forwards;
+}
+
+/* up and down effect */
+
+header nav .up {
+    animation: up 1.5s ease-out forwards;
+}
+
+header nav .down {
+    animation: down 1.5s ease-out forwards;
+}
+
+@keyframes up {
+    from {
+        transform: translateY(-30px);
+    }
+    to {
+        transform: translateY(0);
+    }
+}
+
+@keyframes down {
+    from {
+        transform: translateY(30px);
+    }
+    to {
+        transform: translateY(0);
+    }
+}
+
+/* background */
+
+@keyframes bcgmv {
+    from {
+        background-position-y: 0px;
+    }
+    to {
+        background-position-y: -200px;
+    }
+}
+
+#top-header {
+    animation: bcgmv 1.5s ease-out forwards;
 }
